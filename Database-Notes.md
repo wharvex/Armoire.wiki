@@ -1,0 +1,1 @@
+Database operations are triggered automatically when a change occurs in a `ContainerViewModel.Contents` collection, which is an `ObservableCollection`. See `ContainerViewModel` for the methods that get triggered, all of which are named with a `contents_` prefix.
