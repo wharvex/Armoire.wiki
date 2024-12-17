@@ -7,3 +7,5 @@ The word "drawer" can cause confusion because it can refer to two distinct visua
 We call the button a `DrawerAsContentsView` and the container a `DrawerView`.
 
 The `Drawer` model encompasses both concepts, but only uses the IDs from the `DrawerAsContentsViewModel` instances.
+
+I don't think we need any of the interfaces in the "Interfaces" folder. I made them early on in the project when I had one idea of how to structure everything, but then that idea didn't work well with EF Core.
