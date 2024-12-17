@@ -1,0 +1,1 @@
+The root of the drawer tree is a DrawerAsContentsViewModel with ID `Contents_1`.
